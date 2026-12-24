@@ -1,5 +1,5 @@
-Health check: 2026-12-23 19:31
+Health check: 2026-12-23 19:30
 Computer name: my-macbook
 System: Darwin 27.3
 [OK] Disk space: 60.6% free
-[OK] Network: internet and DNS are working
+[WARNING] Network: connected, but DNS is failing
